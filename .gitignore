@@ -1,0 +1,15 @@
+.venv/
+.direnv/
+__pycache__/
+.idea
+.vscode/
+*.pyc
+models/
+sync
+*.log
+paper/
+*.npz
+.claude/
+*.json
+template/
+.envrc

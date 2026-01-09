@@ -1,0 +1,34 @@
+[project]
+name = "aisec"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "cuml-cu12",
+    "cupy-cuda12x",
+    "datasets>=4.4.1",
+    "joblib",
+    "matplotlib>=3.10.8",
+    "numpy",
+    "pandas>=2.3.3",
+    "scikit-learn",
+    "scipy",
+    "torch",
+    "tqdm",
+    "transformers",
+    "xgboost",
+]
+
+[tool.uv]
+index-strategy = "unsafe-best-match"
+
+[[tool.uv.index]]
+name = "nvidia"
+url = "https://pypi.nvidia.com"
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+
+[tool.uv.sources]
+cuml-cu12 = { index = "nvidia" }
+torch = { index = "pytorch-cu128" }
